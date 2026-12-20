@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Menu Minuman - SegarDrink</title>
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS MENU -->
+    <link rel="stylesheet" href="../css/menu.css" />
+  </head>
+
+  <body>
+    <!-- ================= NAVBAR ================= -->
+    <header>
+      <nav class="navbar">
+        <a href="index.html" class="logo"> 🥤 Segar<span>Drink</span> </a>
+
+        <ul class="nav-links">
+          <li>
+            <a href="index.html">Beranda</a>
+          </li>
+
+          <li>
+            <a href="menu.html" class="active">Menu</a>
+          </li>
+
+          <li>
+            <a href="index.html#tentang">Tentang Kami</a>
+          </li>
+
+          <li>
+            <a href="index.html#kontak">Kontak</a>
+          </li>
+        </ul>
+
+        <a href="https://wa.me/6281234567890" class="btn-order" target="_blank">
+          Pesan Sekarang
+        </a>
+      </nav>
+    </header>
+
+    <!-- ================= HERO MENU ================= -->
+    <section class="menu-hero">
+      <div class="hero-container">
+        <div class="hero-text">
+          <span class="hero-label"> MINUMAN SEGAR SETIAP HARI </span>
+
+          <h1>
+            Temukan Minuman
+            <span>Favoritmu!</span>
+          </h1>
+
+          <p>
+            Berbagai pilihan minuman segar dengan rasa yang nikmat dan harga
+            bersahabat. Temukan kesegaran di setiap tegukan.
+          </p>
+
+          <a href="#kategori" class="btn-hero">
+            Lihat Menu
+            <span>→</span>
+          </a>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=1000"
+            alt="Aneka minuman segar"
+          />
+
+          <div class="hero-decoration">
+            <span>Fresh & Delicious!</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KATEGORI ================= -->
+    <section class="category-section" id="kategori">
+      <div class="container">
+        <div class="section-heading">
+          <span class="category-label"> 🥤 Pilih Sesuai Selera </span>
+
+          <h2>Pilihan <span>Kategori</span></h2>
+
+          <p>Temukan minuman favorit sesuai selera Anda.</p>
+
+          <div class="heading-decoration"></div>
+        </div>
+
+        <!-- KARTU KATEGORI -->
+        <div class="category-grid">
+          <!-- SEMUA -->
+          <button
+            class="category-card active"
+            data-category="semua"
+            aria-pressed="true"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500"
+              alt="Semua minuman"
+            />
+
+            <span class="category-name"> <span>▦</span> Semua </span>
+          </button>
+
+          <!-- TRADISIONAL -->
+          <button
+            class="category-card"
+            data-category="tradisional"
+            aria-pressed="false"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1513558161293-cdadcf081966?w=500"
+              alt="Es tradisional"
+            />
+
+            <span class="category-name"> <span>🌿</span> Es Tradisional </span>
+          </button>
+
+          <!-- ES TEH -->
+          <button
+            class="category-card"
+            data-category="teh"
+            aria-pressed="false"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500"
+              alt="Es teh"
+            />
+
+            <span class="category-name"> <span>☕</span> Es Teh </span>
+          </button>
+
+          <!-- KEKINIAN -->
+          <button
+            class="category-card"
+            data-category="kekinian"
+            aria-pressed="false"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500"
+              alt="Minuman kekinian"
+            />
+
+            <span class="category-name"> <span>★</span> Minuman Kekinian </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DAFTAR PRODUK ================= -->
+    <section class="menu-section" id="daftar-menu">
+      <div class="container">
+        <div class="menu-heading">
+          <div>
+            <span class="menu-label"> MENU SEGRARDRINK </span>
+
+            <h2>Menu <span>Favorit Kami</span></h2>
+
+            <p>Pilih minuman yang ingin kamu nikmati.</p>
+          </div>
+
+          <div class="product-count">
+            <span id="productCount">8</span> Produk
+          </div>
+        </div>
+
+        <!-- GRID PRODUK -->
+        <div class="product-grid" id="productGrid">
+          <!-- PRODUK 1 -->
+          <div class="product-card" data-category="tradisional">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1513558161293-cdadcf081966?w=600"
+                alt="Es Doger"
+              />
+
+              <span class="product-badge"> Favorit </span>
+            </div>
+
+            <div class="product-info">
+              <span class="product-category"> Es Tradisional </span>
+
+              <h3>Es Doger</h3>
+
+              <p>
+                Minuman tradisional dengan perpaduan kelapa, susu, dan aneka
+                isian.
+              </p>
+
+              <div class="product-bottom">
+                <span class="price"> Rp10.000 </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PRODUK 2 -->
+          <div class="product-card" data-category="teh">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600"
+                alt="Es Teh Manis"
+              />
+            </div>
+
+            <div class="product-info">
+              <span class="product-category"> Es Teh </span>
+
+              <h3>Es Teh Manis</h3>
+
+              <p>Teh pilihan dengan rasa manis dan kesegaran yang pas.</p>
+
+              <div class="product-bottom">
+                <span class="price"> Rp5.000 </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PRODUK 3 -->
+          <div class="product-card" data-category="kekinian">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600"
+                alt="Es Milo"
+              />
+            </div>
+
+            <div class="product-info">
+              <span class="product-category"> Minuman Kekinian </span>
+
+              <h3>Es Milo</h3>
+
+              <p>Minuman cokelat dingin yang creamy dan nikmat.</p>
+
+              <div class="product-bottom">
+                <span class="price"> Rp12.000 </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PRODUK 4 -->
+          <div class="product-card" data-category="tradisional">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1513558161293-cdadcf081966?w=600"
+                alt="Es Jeruk"
+              />
+            </div>
+
+            <div class="product-info">
+              <span class="product-category"> Es Tradisional </span>
+
+              <h3>Es Jeruk</h3>
+
+              <p>Perpaduan jeruk segar dengan rasa manis dan sedikit asam.</p>
+
+              <div class="product-bottom">
+                <span class="price"> Rp8.000 </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PRODUK 5 -->
+          <div class="product-card" data-category="kekinian">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=600"
+                alt="Matcha Latte"
+              />
+            </div>
+
+            <div class="product-info">
+              <span class="product-category"> Minuman Kekinian </span>
+
+              <h3>Matcha Latte</h3>
+
+              <p>Perpaduan matcha dan susu dengan rasa creamy.</p>
+
+              <div class="product-bottom">
+                <span class="price"> Rp15.000 </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PRODUK 6 -->
+          <div class="product-card" data-category="kekinian">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600"
+                alt="Es Cokelat"
+              />
+            </div>
+
+            <div class="product-info">
+              <span class="product-category"> Minuman Kekinian </span>
+
+              <h3>Es Cokelat</h3>
+
+              <p>Cokelat dengan rasa manis yang menyegarkan.</p>
+
+              <div class="product-bottom">
+                <span class="price"> Rp12.000 </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PRODUK 7 -->
+          <div class="product-card" data-category="kekinian">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+                alt="Es Cappuccino"
+              />
+            </div>
+
+            <div class="product-info">
+              <span class="product-category"> Minuman Kekinian </span>
+
+              <h3>Es Cappuccino</h3>
+
+              <p>Perpaduan kopi dan susu yang nikmat.</p>
+
+              <div class="product-bottom">
+                <span class="price"> Rp14.000 </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PRODUK 8 -->
+          <div class="product-card" data-category="teh">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600"
+                alt="Lemon Tea"
+              />
+            </div>
+
+            <div class="product-info">
+              <span class="product-category"> Es Teh </span>
+
+              <h3>Lemon Tea</h3>
+
+              <p>Perpaduan teh dan lemon yang segar dan nikmat.</p>
+
+              <div class="product-bottom">
+                <span class="price"> Rp7.000 </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PESANAN KOSONG -->
+        <div class="empty-menu" id="emptyMenu" hidden>
+          <div>🥤</div>
+
+          <h3>Produk tidak ditemukan</h3>
+
+          <p>Belum ada minuman dalam kategori ini.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-about">
+          <h3>🥤 SegarDrink</h3>
+
+          <p>
+            Kesegaran dalam setiap tegukan. Nikmati berbagai pilihan minuman
+            favorit dengan harga terjangkau.
+          </p>
+        </div>
+
+        <div>
+          <h3>Navigasi</h3>
+
+          <a href="index.html">Beranda</a>
+          <a href="menu.html">Menu</a>
+          <a href="index.html#tentang">Tentang Kami</a>
+        </div>
+
+        <div>
+          <h3>Jam Operasional</h3>
+
+          <p>Senin - Minggu</p>
+          <p>09.00 - 21.00 WIB</p>
+        </div>
+
+        <div>
+          <h3>Hubungi Kami</h3>
+
+          <p>WhatsApp: 0812-3456-7890</p>
+
+          <a
+            href="https://wa.me/6281234567890"
+            target="_blank"
+            class="footer-whatsapp"
+          >
+            Chat WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="copyright">&copy; 2026 SegarDrink. All Rights Reserved.</div>
+    </footer>
+
+    <!-- NOTIFIKASI -->
+    <div class="toast" id="toast">
+      <span>✓</span>
+      <p id="toastMessage">Produk berhasil ditambahkan!</p>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="../js/menu.js"></script>
+    <script src="../js/transition.js"></script>
+  </body>
+</html>
