@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hubungi SegarDrink untuk informasi dan pemesanan minuman segar.">
+    <title>Kontak Kami | SegarDrink</title>
+
+    <link rel="stylesheet" href="css/kontak.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="css/kontak.css" rel="stylesheet"></link>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-glass-water"></i>
+            Segar<span>Drink</span>
+        </a>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html">Beranda</a>
+            <a href="menu.html">Menu</a>
+            <a href="tentang.html">Tentang Kami</a>
+            <a href="kontak.html" class="active">Kontak</a>
+        </nav>
+
+        <a href="menu.html" class="nav-button">Pesan Sekarang</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- HERO -->
+    <section class="contact-hero">
+        <div class="contact-hero-content">
+            <span class="section-label">HUBUNGI KAMI</span>
+
+            <h1>
+                Ada yang Ingin
+                <span>Ditanyakan?</span>
+            </h1>
+
+            <p>
+                Kami senang mendengar dari kamu! Hubungi SegarDrink
+                untuk informasi menu, pemesanan, maupun pertanyaan lainnya.
+            </p>
+
+            <a href="#contact-information" class="primary-button">
+                Hubungi Kami
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="contact-hero-image">
+            <img src="image/kontak.png" alt="Minuman segar SegarDrink">
+            <div class="hero-image-badge">
+                <i class="fa-solid fa-heart"></i>
+                Selalu Siap Melayani
+            </div>
+        </div>
+    </section>
+
+    <!-- INFORMASI KONTAK -->
+    <section class="contact-information" id="contact-information">
+
+        <div class="section-heading">
+            <span class="section-label">INFORMASI KONTAK</span>
+            <h2>Terhubung dengan <span>SegarDrink</span></h2>
+            <p>Pilih cara yang paling mudah untuk menghubungi kami.</p>
+        </div>
+
+        <div class="contact-cards">
+
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+
+                <h3>WhatsApp</h3>
+                <p>Hubungi kami untuk bertanya atau melakukan pemesanan.</p>
+
+                <a href="https://wa.me/6289697728993" id="whatsappLink" target="_blank" rel="noopener">
+                    Hubungi Sekarang
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <h3>Lokasi Kami</h3>
+                <p>Temukan lokasi penjualan SegarDrink melalui Google Maps.</p>
+
+                <a href="https://maps.app.goo.gl/4krwzpjmi82tYuEY7"
+                   target="_blank" rel="noopener">
+                    Lihat Lokasi
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+
+                <h3>Jam Operasional</h3>
+                <p>Informasi waktu pelayanan SegarDrink.</p>
+
+                <span class="contact-detail">
+                    Silakan hubungi kami
+                </span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FORMULIR KONTAK -->
+    <section class="contact-form-section">
+
+        <div class="form-intro">
+            <span class="section-label">KIRIM PESAN</span>
+
+            <h2>Yuk, Ceritakan <span>Kebutuhanmu!</span></h2>
+
+            <p>
+                Punya pertanyaan, saran, atau ingin mengetahui
+                informasi produk kami? Isi formulir berikut.
+                Pesanmu akan diteruskan melalui WhatsApp.
+            </p>
+
+            <div class="form-note">
+                <i class="fa-solid fa-circle-check"></i>
+                Kami siap membantu menjawab pertanyaanmu.
+            </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+            <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input
+                    type="text"
+                    id="nama"
+                    placeholder="Masukkan nama kamu"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="contoh@email.com"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="subjek">Subjek Pesan</label>
+                <select id="subjek" required>
+                    <option value="">Pilih subjek pesan</option>
+                    <option value="Informasi Menu">Informasi Menu</option>
+                    <option value="Pemesanan Minuman">Pemesanan Minuman</option>
+                    <option value="Kerja Sama">Kerja Sama</option>
+                    <option value="Saran dan Masukan">Saran dan Masukan</option>
+                    <option value="Pertanyaan Lainnya">Pertanyaan Lainnya</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="pesan">Pesan</label>
+                <textarea
+                    id="pesan"
+                    rows="5"
+                    placeholder="Tuliskan pesan kamu di sini..."
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="submit-button">
+                Kirim Pesan melalui WhatsApp
+                <i class="fa-brands fa-whatsapp"></i>
+            </button>
+
+        </form>
+    </section>
+
+    <!-- CTA -->
+    <section class="contact-cta">
+        <h2>Sudah Menemukan Minuman Favoritmu?</h2>
+        <p>Jangan ragu untuk menikmati kesegaran dari SegarDrink.</p>
+
+        <a href="menu.html" class="primary-button">
+            Lihat Menu Kami
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 SegarDrink. Semua Hak Dilindungi.</p>
+
+        <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/kontak.js"></script>
+    <script src="js/transition.js"></script>
+</body>
+</html>
